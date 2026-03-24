@@ -1,0 +1,26 @@
+{
+  "image_id": "img_0024",
+  "image_path": "egmr_queue\\img_0024.jpg",
+  "gradcam_path": "egmr_queue\\gradcam_0024.jpg",
+  "bbox": [
+    60,
+    60,
+    260,
+    260
+  ],
+  "predicted_class": "Damaged_Deformed",
+  "confidence": 0.9042,
+  "gradcam_score": 0.2259,
+  "class_probs": {
+    "Intact": 0.7181,
+    "Damaged_Seal": 0.2451,
+    "Damaged_Deformed": 0.0367
+  },
+  "entropy": 0.7037,
+  "confidence_margin": 0.473,
+  "uncertainty_score": 0.6965,
+  "timestamp": "2025-03-05T11:55:00",
+  "operator_label": null,
+  "review_time_sec": null,
+  "status": "pending"
+}
